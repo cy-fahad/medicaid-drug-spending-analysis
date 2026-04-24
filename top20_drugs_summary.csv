@@ -1,0 +1,21 @@
+Drug,Generic,Manufacturers,2023 Spend ($M),2023 Claims,CAGR 2019-23 (%),Outlier Flagged
+Humira(Cf) Pen,Adalimumab,1,4204.8,"471,015",0.1,No
+Biktarvy,Bictegrav/Emtricit/Tenofov Ala,1,3162.17,"793,781",0.05,No
+Trulicity,Dulaglutide,1,2867,"2,784,493",0.03,No
+Ozempic,Semaglutide,1,2085.49,"2,064,001",-0.05,No
+Jardiance,Empagliflozin,1,1850.52,"2,315,694",0.05,No
+Stelara*,Ustekinumab,1,1707.88,"74,213",0.05,No
+Invega Sustenna,Paliperidone Palmitate,1,1664.66,"625,992",0.06,No
+Trikafta,Elexacaftor/Tezacaftor/IVacaft,1,1496.21,"60,796",0.02,No
+Vyvanse,Lisdexamfetamine Dimesylate,1,1395.19,"3,904,773",0.05,No
+Vraylar,Cariprazine HCl,1,1207.51,"898,411",0.03,No
+Eliquis,Apixaban,1,1184.42,"1,978,244",0.05,No
+Dupixent Pen,Dupilumab,1,1082.35,"295,321",0.07,No
+Suboxone,Buprenorphine HCl/Naloxone HCl,1,974.92,"3,060,378",0.01,No
+Hemlibra,Emicizumab-Kxwh,1,927.7,"31,033",0.01,Yes
+Symbicort,Budesonide/Formoterol Fumarate,1,914.05,"2,282,176",0.02,No
+Lantus Solostar,"Insulin Glargine,Hum.Rec.Anlog",1,900.46,"1,882,293",0,No
+Enbrel Sureclick,Etanercept,1,854.17,"121,335",0.07,No
+Abilify Maintena,Aripiprazole,1,786.23,"320,525",0.04,No
+Keytruda,Pembrolizumab,1,777.5,"78,293",0.06,No
+Farxiga,Dapagliflozin Propanediol,1,757.35,"1,055,606",0.01,No
